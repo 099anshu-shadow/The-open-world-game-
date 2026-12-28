@@ -1,0 +1,106 @@
+PROJECT: ASTRAVA — GOOGLE AI STUDIO
+TASK: COMPLETE MALE STARTER HERO CHARACTER DESIGN, RIGGING, ANIMATION,
+MOVEMENT, RENDERER INTEGRATION AND VISUAL QUALITY IMPLEMENTATION.
+
+Use the uploaded ASTRAVA Male Starter Hero Reference Board and all supplied
+design documents as visual and technical guidance.
+
+EXISTING ARCHITECTURE — MUST PRESERVE:
+- Native Android Kotlin
+- Jetpack Compose
+- Custom OpenGL ES 3.0 renderer
+- Room Database
+
+Do not migrate to Unity, Unreal, React, Three.js, or another framework.
+Do not replace or duplicate existing systems.
+
+CANON AND IDENTITY:
+The reference board is a visual proposal. Preserve the previously approved
+official starter hero identity, story, appearance and weapon decisions.
+Do not silently change ASTRAVA canon or replace existing characters.
+The proposed white/blue/gold costume and blue energy sword are not canon
+unless explicitly approved by the project owner.
+
+PHASE 1 — AUDIT:
+Inspect the actual source code and identify:
+- Character model/asset loader
+- OpenGL ES character renderer
+- Skeletal animation and skinning implementation
+- Movement and physics systems
+- Camera controller
+- Input manager
+- Character data and save systems
+- Existing asset formats and asset paths
+
+Return exact file paths, class names, method signatures, and dependencies.
+Do not invent APIs. Identify reusable systems and missing capabilities.
+
+PHASE 2 — VISUAL DESIGN:
+Prepare consistent front, back, left, right, three-quarter and face views.
+Specify hair, face, body proportions, outfit layers, fabric/leather/metal
+materials, accessories, footwear, weapon attachment points and silhouette.
+Maintain the same identity and proportions across every view.
+Provide close-up details and a model turntable preview.
+
+PHASE 3 — MODEL AND RIG:
+Prepare a production asset specification:
+- Humanoid skeleton: root, pelvis, spine, chest, neck, head, arms, hands,
+  fingers, legs, feet and toes as needed.
+- Skin weights and deformation tests.
+- Weapon attachment socket(s).
+- Optional hair and cloth secondary-motion bones.
+- Facial rig/blend shapes where supported.
+- LODs, UVs, texture maps and mobile memory budgets.
+
+Do not claim a rigged model exists until an actual model asset has been created,
+imported and tested.
+
+PHASE 4 — ANIMATION:
+Create or specify separate clips for:
+Idle, Walk, Run, Sprint, Start Run, Stop Run, Turn Left/Right,
+Jump Start, Jump Loop, Fall, Landing, Dodge, Weapon Draw, Weapon Sheathe,
+Normal Attack, Heavy Attack, Skill, Ultimate, Hit, Stagger and Interaction.
+
+Use smooth crossfades, suitable transition rules, animation events and
+movement-speed synchronization. Avoid foot sliding and abrupt rotation.
+Use root motion only where appropriate and compatible with the existing
+controller; otherwise use in-place clips with code-driven movement.
+
+PHASE 5 — MOVEMENT:
+Integrate camera-relative movement, acceleration, deceleration, turning,
+grounding, gravity, jump, terrain following, collision, slope handling and
+sprint input with the existing physics/controller systems.
+Do not create a second independent physics system.
+
+PHASE 6 — OPENGL RENDERING:
+Integrate skeletal pose evaluation, bone transforms, skinning, materials,
+lighting, shadows, LOD and animation updates into the existing OpenGL ES 3.0
+render loop. Keep rendering off the Compose UI layer.
+Respect GL thread/lifecycle requirements and avoid per-frame allocations.
+
+PHASE 7 — QUALITY:
+Target 60 FPS on capable devices, not as a universal guarantee.
+Profile GPU, CPU, memory, thermal and battery behavior.
+Test silhouette, facial consistency, cloth/hair motion, foot contact,
+weapon attachment, animation transitions, camera framing and all supported
+landscape aspect ratios.
+
+PHASE 8 — DELIVERABLES:
+- Visual design and turnaround sheet
+- Model/rig asset specification
+- Animation clip list and state machine
+- Exact project file-change plan
+- Integrated Kotlin source changes
+- Actual model/animation assets or clearly identified asset tasks
+- Build/test report
+- Runtime screenshots/video from the real project
+
+SAFETY OF CHANGES:
+Back up before edits. Preserve save data. Do not delete working systems.
+Do not overwrite files without explaining the exact diff.
+First deliver the audit and integration plan. Wait for approval before
+major or destructive changes.
+
+FINAL GOAL:
+A premium, fully animated 3D anime fantasy starter hero that moves naturally,
+runs, jumps, turns, fights and interacts in the existing ASTRAVA world.

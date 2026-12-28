@@ -1,0 +1,7 @@
+ASTRAVA — 50 Separate Visual Reference Panels
+
+These 50 PNG files were individually cropped from the generated 5x10 reference overview sheet.
+They are visual direction thumbnails, not final production screenshots or implementation assets.
+Use them as visual guidance in Google AI Studio alongside the ASTRAVA Master Design Pack.
+
+Numbering follows left-to-right, top-to-bottom order (01–50).

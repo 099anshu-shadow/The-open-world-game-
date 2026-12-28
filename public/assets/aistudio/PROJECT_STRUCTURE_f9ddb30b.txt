@@ -1,0 +1,46 @@
+ASTRAVA/
+  settings.gradle.kts
+  build.gradle.kts
+  gradle.properties
+  gradle/wrapper/gradle-wrapper.properties
+  app/
+    build.gradle.kts
+    src/main/AndroidManifest.xml
+    src/main/java/com/aistudio/astrava/qvxmrk/
+      MainActivity.kt
+      ui/
+        ASTRAVAApp.kt
+      rendering/
+        GameSurfaceView.kt
+      domain/
+        GameContent.kt
+      input/
+        GameInput.kt
+      persistence/
+        ASTRAVADatabase.kt
+        GameRepository.kt
+    src/test/java/com/aistudio/astrava/qvxmrk/
+      GameContentTest.kt
+  core/                 (future extracted engine module)
+  characters/           (future feature module)
+  creatures/
+  bosses/
+  world/
+  environment/
+  combat/
+  inventory/
+  quests/
+  dialogue/
+  audio/
+  ui-feature/
+  assets/
+    characters/
+    creatures/
+    bosses/
+    weapons/
+    artifacts/
+    regions/
+    weather/
+    audio/
+  docs/
+  tools/

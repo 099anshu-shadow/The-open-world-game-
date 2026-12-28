@@ -1,0 +1,6 @@
+{
+  "name": "ASTRAVA",
+  "description": "Full 3D fantasy action RPG with five interconnected streaming regions, Kael, Sera, Lily, 8-element reaction combat, bosses, Story mode, and cozy Normal Life camp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

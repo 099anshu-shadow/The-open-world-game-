@@ -1,0 +1,21 @@
+asset_id,category,region_or_owner,format,source_status,priority,notes
+hero_male,character,starter,glb,missing,critical,approved male starter identity
+hero_female,character,starter,glb,missing,critical,approved female starter identity
+kael,character,green-valley,glb,reported_existing,high,verify source mesh and rig
+sera,character,starter,glb,reported_existing,high,verify source mesh and rig
+lily,character,companion,glb,reported_existing,high,preserve gradual memory reveal
+npc_modular_base,npc,all,glb,missing,high,modular body and costume kit
+wildlife_pack,creature,all,glb,missing,medium,proposal taxonomy
+low_enemy_pack,enemy,all,glb,missing,high,readable telegraphs
+high_enemy_pack,enemy,all,glb,missing,high,phase and counter logic
+regional_boss_pack,boss,regions,glb,missing,high,names require canon approval
+green_valley,environment,green-valley,glb+textures,prototype_reported,critical,verify actual mesh quality
+frost_kingdom,environment,frost-kingdom,glb+textures,prototype_reported,high,verify actual mesh quality
+desert_realm,environment,desert-realm,glb+textures,prototype_reported,high,verify actual mesh quality
+shadow_forest,environment,shadow-forest,glb+textures,prototype_reported,high,verify actual mesh quality
+sky_kingdom,environment,sky-kingdom,glb+textures,prototype_reported,high,verify actual mesh quality
+weather_fx,environment,all,shader+data,missing,high,weather states and transitions
+signature_weapons,weapon,characters,glb,partial_reported,high,confirm approved weapon canon
+artifacts,artifact,world,glb+json,missing,medium,data-driven relic definitions
+ui_icons,ui,all,png+vector,missing,high,consistent icon language
+audio_banks,audio,all,ogg+json,partial_reported,medium,confirm source/license
